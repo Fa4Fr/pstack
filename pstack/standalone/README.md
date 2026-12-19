@@ -1,7 +1,14 @@
-# Standalone verification profile
+# Standalone pstack profile
 
-A small fork of Poteto's pstack for a repository shared by Codex and Claude Code. Install only the contents of this profile's skills directory in the project's skill directories. Keep LICENSE with redistributed copies. The upstream Cursor plugin and its generated adapter are separate distributions. Installing those alongside this profile duplicates commands.
+Use this profile instead of the full plugin when the project needs the same development workflow in Codex and Claude Code. Copy only `skills/poteto-mode/` into the host's skill directories and retain LICENSE. The included references are loaded by task, not published as separate skills. No dependency on Cursor Cloud, a particular model or a PR service.
 
-The profile adapts poteto-mode, architect, autopilot-stack, and the pstack principles for verifiable units, behavior tests, root causes, measurement and proof. It has no model pins, plugin dependencies, background timers, automatic publishing or implicit permission to land changes.
+| Original pstack mechanisms | Local adaptation |
+| --- | --- |
+| poteto-mode, architect, feature, bug-fix, refactoring | SKILL.md dispatches to playbooks/change.md |
+| swarm, autopilot-stack, shipping, prove-it-works | verification.md assigns independent checks, reads evidence and binds the verdict to the candidate |
+| autonomous-run, pause-safely, session-pickup | playbooks/handoff.md tracks ownership, work that can continue and recovery |
+| create-verification-skill, benchmark-checklist | The host supplies real control surfaces, proof commands, isolation and measurement criteria |
 
-The host project supplies scope, permissions, communication rules, verification criteria and any preview policy. Only load the verification procedure for a change that needs evidence. Test the same revision and dependencies that will actually be used.
+The host project names its verification instructions in its agent rules. Those instructions define the accepted risks, permitted delegation, local evidence format, preview conditions and any executable checks. The profile coordinates agents through instructions. It cannot grant permissions, create unattended workers by itself, guarantee reviewer independence or enforce a repository merge gate.
+
+For an integration check, present a passing change to a fresh reviewer, then change only a test on the candidate. A new review must be required. Next omit one required check. The result must stay pending. Finally reproduce a violation on the candidate. It must fail even when the remaining checks pass.
