@@ -1,0 +1,26 @@
+# Local pstack from source
+
+Use this adapter when a host project supplies the shared source tree directly. Resolve `<pstack>` as the directory two levels above this file. Resolve `<kit>` as its sibling `cursor-team-kit`. Read the host's entry rules and the matching sibling adapter, `codex.md` or `claude-code.md`. Apply the local overrides here to plugin and cloud assumptions in those instructions.
+
+## Authority and dispatch
+
+- Follow the host's instruction hierarchy, permissions, communication rules and resource limits throughout. Playbooks describe execution within a grant. They cannot authorize new work, recursive delegation, network access, installations, global configuration, paid runs, publication, merges or destructive operations. In particular, override the blanket autonomy in `poteto-mode` and the reversible-choice rule in `worker.md` where the host reserves a decision. A plan or review alone gives no execution grant.
+- For development, read `<pstack>/skills/poteto-mode/SKILL.md` in full. Follow its triggers. Resolve playbooks under `skills/poteto-mode/playbooks/` and load each applicable principle, reference and routed skill as needed. For a named pstack skill read `<pstack>/skills/<name>/SKILL.md`. For a team-kit skill such as `deslop`, `control-ui` or `control-cli`, read `<kit>/skills/<name>/SKILL.md`. Resolve relative paths from the referring file. Apply its procedure. A catalog entry or slash command is unnecessary. Never infer permission to run bundled scripts from a file reference.
+- Keep the operator's decisions, implementation, and independent judgment separate. Keep proposals distinct from accepted scope. If a capability is unavailable, check for a permitted equivalent that establishes the same result. Record the substitution and its limits. If no equivalent exists, name the gap and leave dependent work pending. Proceed with unaffected work. This overrides skip-and-continue rules for required checks.
+
+## Delegation
+
+Use a fresh development session for the authorized plan. Keep unrelated user messages and sensitive content out of the session. A new worker can inherit messages and project rules. Briefs alone cannot guarantee context isolation.
+
+1. Before assigning a PR, verify its approved scope, dependencies, target checkout, base commit and current owner. Give each PR one owner. Use separate authorized worktrees for simultaneous writers. Otherwise serialize writes. Check shared resources outside worktrees too. A worktree does not isolate processes or credentials. If the task requires a separate machine, a local checkout alone is insufficient.
+2. Start the brief with `Read <pstack>/skills/poteto-mode/worker.md before anything else.` Expand all paths to absolute paths. Then explicitly override worker defaults with host restrictions, reserved decisions, acceptance criteria, required checks and escalation route. Include this adapter, the client adapter, host entry, role, allowed paths, evidence location, checkout, base and the absolute path to the main skill. For a local equivalent of a named delegate, require reading `<pstack>/agents/<name>.md` and its required skills. Preserve the role's duties even when using a generic tool type.
+3. Require an initial path and revision check. If ownership conflicts, report to the coordinator and pause the overlapping writes. Never assign a replacement until the former writer has stopped. If nested delegation is unavailable, return independent review requests to the coordinator.
+4. Verify the actual result even after a successful tool exit. Inspect the diff, changed files, artifact and test evidence. Check for denied writes and stale outputs. Give independent reviewers the approved criteria and exact candidate with their own evidence paths. Never substitute self-review for a required independent verdict. Recheck candidate identity before accepting evidence. Missing evidence, a changed candidate or an interrupted check cannot establish a pass.
+
+## Claude Code in local mode
+
+Use the `claude-code.md` tool mappings subject to the live schema. Read source files directly instead of assuming plugin commands, installed agent types or a generated tree. For a missing plugin agent use a fresh `Agent` with the role brief above and an available type matching its permissions. Prefer `Explore` for read-only inspection if available. Check that the selected tool can perform the required verification. Use `isolation: "worktree"` only if available and authorized, verify its actual base and ensure local sources are present there. Do not copy model slugs across providers. Use permitted session defaults when appropriate and disclose lost model diversity. Do not read client-private transcripts or write model rules without authorization.
+
+## Pause and resume
+
+Use the host's permitted handoff location. Record owner, scope, approved decisions, checkout, base, current head, uncommitted changes, artifact, last completed checks and evidence paths, blockers and next action. Exclude secrets. Identify any temporary record that will expire. On pickup, check live workers, branch, status, diff and relevant results against that record. Preserve unfinished work. Reconcile discrepancies before continuing. A missing scheduler or wake mechanism means the session must be restarted explicitly. Do not promise unattended recovery.
