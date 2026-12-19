@@ -1,0 +1,7 @@
+# Independent verification
+
+1. Identify the exact artifact, source revision, relevant dependencies and acceptance criteria. Confirm that the item under test matches the candidate. A dirty checkout or a floating branch name alone cannot identify a build.
+2. Start from the requirement and the diff. Follow affected callers and changed contracts. Decide which observable failure would disprove each claim. Check changed tests for weakened expectations and removed coverage.
+3. Exercise the artifact independently. Cover the intended case and a meaningful failure or boundary case. Run the relevant integration checks when a boundary changes. Check for regressions in affected neighbors. For measurements, record sample size, spread and possible effects of skipped work, cache state or resource contention.
+4. Record the candidate identity, reviewer, checks actually run, expected and observed behavior, evidence location, omissions and verdict. Distinguish a demonstrated defect from an unavailable prerequisite. A missing required check, interrupted run or unresolved discrepancy leaves the verdict pending. A confirmed violation fails the candidate. Pass only after all required checks succeed independently.
+5. Every subsequent change creates a new candidate. Re-evaluate the affected evidence before a new verdict. Keep prior results attached to their original candidate. A verdict alone never authorizes publishing, merging or changing external state.
